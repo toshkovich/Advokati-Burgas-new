@@ -513,3 +513,13 @@ footer {
     line-height: 1.5;
   }
 }
+
+/* Отзиви от клиенти */
+.reviews-summary { text-align:center; font-size:1.1rem; margin:-10px 0 25px; color:#002a55; }
+.reviews-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; max-width:1100px; margin:0 auto; }
+.review-card { margin:0; background:#fff; border-left:5px solid #f9d923; border-radius:10px; padding:20px 22px; box-shadow:0 4px 14px rgba(0,42,85,.10); display:flex; flex-direction:column; }
+.review-stars { color:#f4b400; letter-spacing:2px; font-size:1.15rem; }
+.review-card blockquote { margin:10px 0 14px; font-style:italic; line-height:1.55; color:#1d2b3a; flex:1; }
+.review-card figcaption { font-size:.9rem; color:#002a55; }
+.reviews-more { text-align:center; margin-top:25px; }
+.reviews-more a { display:inline-block; background:#002a55; color:#f9d923; padding:10px 22px; border-radius:25px; text-decoration:none; font-weight:bold; }
