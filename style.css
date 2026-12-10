@@ -523,3 +523,20 @@ footer {
 .review-card figcaption { font-size:.9rem; color:#002a55; }
 .reviews-more { text-align:center; margin-top:25px; }
 .reviews-more a { display:inline-block; background:#002a55; color:#f9d923; padding:10px 22px; border-radius:25px; text-decoration:none; font-weight:bold; }
+
+/* Бутони за бърз контакт (Обадете се / Viber) */
+.contact-bar { position: fixed; bottom: 14px; right: 14px; z-index: 60; display: flex; gap: 8px; }
+.contact-bar a { display: inline-flex; align-items: center; gap: 7px; font-weight: 700; padding: 12px 16px; border-radius: 30px; box-shadow: 0 4px 14px rgba(0,0,0,0.25); text-decoration: none; transition: transform .2s; }
+.contact-bar a:hover { transform: translateY(-2px); }
+.contact-bar .cb-call { background: #f9d923; color: #002a55; }
+.contact-bar .cb-viber { background: #7360f2; color: #fff; }
+@media (max-width: 600px) {
+  body { padding-bottom: 72px; }
+  .contact-bar { left: 12px; right: 12px; justify-content: center; }
+  .contact-bar a { flex: 1; justify-content: center; }
+}
+
+/* Таблица с цени */
+#ceni td { padding: 10px 8px; border-bottom: 1px solid #e3e8ef; font-size: 15.5px; vertical-align: top; }
+#ceni td b { color: #002a55; white-space: nowrap; }
+@media (max-width: 600px) { #ceni td b { white-space: normal; } }
