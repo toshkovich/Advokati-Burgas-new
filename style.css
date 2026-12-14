@@ -4,8 +4,8 @@ body {
   padding: 0;
   background: #f8fafd;
   color: #23313c;
-  /* Safe area for Facebook/In-App browsers */
-  padding-top: env(safe-area-inset-top);
+  /* Без отстъп горе: hero сам пази safe area, иначе над него остава светла ивица */
+  padding-top: 0;
 }
 
 .hero {
@@ -329,14 +329,6 @@ footer {
   font-size: 0.98rem;
 }
 
-/* Facebook/In-App Browser specific adjustments */
-@supports (padding: max(0px)) {
-  body {
-    /* Enhanced safe area for iOS devices in Facebook/Instagram */
-    padding-top: max(20px, env(safe-area-inset-top));
-  }
-}
-
 /* Facebook WebView and In-App browser adjustments */
 @media (max-width: 600px) and (display-mode: browser) {
   .hero {
@@ -361,11 +353,6 @@ footer {
 }
 
 @media (max-width: 600px) {
-  body {
-    /* Additional safe zone for Facebook/In-App browsers */
-    padding-top: max(20px, env(safe-area-inset-top));
-  }
-  
   .hero {
     height: auto;
     min-height: 380px;
